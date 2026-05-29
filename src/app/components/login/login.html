@@ -1,0 +1,28 @@
+<div class="page">
+
+  <div class="login-container">
+
+    <h2>User Portal Login</h2>
+
+    <input
+      type="text"
+      placeholder="User ID"
+      [(ngModel)]="userId">
+
+    <input
+      type="password"
+      placeholder="Password"
+      [(ngModel)]="password">
+
+    <select [(ngModel)]="role">
+      <option>General User</option>
+      <option>Admin</option>
+    </select>
+
+    <button (click)="login()">
+      Login
+    </button>
+
+  </div>
+
+</div>
